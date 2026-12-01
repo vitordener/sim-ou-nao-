@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffd6e4">
+  <title>Tenho uma pergunta pra você... ❤️</title>
+
+  <!-- Prévia do link no WhatsApp -->
+  <meta property="og:title" content="Tenho uma pergunta muito importante pra você... ❤️">
+  <meta property="og:description" content="Abre aí e responde com sinceridade 🥹">
+  <meta property="og:type" content="website">
+  <meta name="description" content="Abre aí e responde com sinceridade 🥹">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Corações caindo no fundo -->
+  <div id="coracoes" aria-hidden="true"></div>
+
+  <!-- Frase engraçada que aparece a cada tentativa -->
+  <div id="frase" role="status" aria-live="polite"></div>
+
+  <!-- TELA 1: a pergunta -->
+  <main id="telaPergunta" class="tela ativa">
+    <div class="cartao">
+      <div class="emoji-topo">💌</div>
+      <h1 class="pergunta">Quer namorar comigo? <span class="nowrap">❤️🥹</span></h1>
+      <p class="sub">Pensa com carinho, tá? 🥰</p>
+
+      <div class="botoes" id="botoes">
+        <button id="btnSim" class="btn btn-sim" type="button">SIM ❤️</button>
+        <button id="btnNao" class="btn btn-nao" type="button">NÃO 😢</button>
+      </div>
+      <p class="contador" id="contador"></p>
+    </div>
+  </main>
+
+  <!-- TELA 2: comemoração -->
+  <section id="telaSim" class="tela" aria-hidden="true">
+    <div class="cartao cartao-sim">
+      <div class="emoji-grande">😍</div>
+      <h2 class="titulo-sim">EU SABIA! ❤️😍</h2>
+      <p class="msg-sim">Agora somos oficialmente um casal<br><small>(pelo menos nessa brincadeira 😂)</small></p>
+      <p class="te-amo">Te amo! ❤️</p>
+      <button id="btnDeNovo" class="btn btn-denovo" type="button">Responder de novo 🔁</button>
+    </div>
+  </section>
+
+  <canvas id="confete" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
